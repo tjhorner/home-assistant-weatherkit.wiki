@@ -1,4 +1,4 @@
-Since Home Assistant 2023.10, the WeatherKit integration is provided as an official component of Home Assistant. This means you will need to remove the custom component from your Home Assistant installation to continue receiving updates to the component.
+Since Home Assistant 2023.10, the WeatherKit integration is provided as an official component of Home Assistant. This means you will need to remove the custom component from your Home Assistant installation to continue receiving updates for the WeatherKit integration.
 
 To remove via HACS:
 
