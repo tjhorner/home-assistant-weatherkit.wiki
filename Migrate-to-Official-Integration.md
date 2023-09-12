@@ -4,6 +4,12 @@ Having the custom component live alongside the official integration may also cau
 
 ## Remove via HACS
 
+You can use this My button to go directly to the HACS repository page in your Home Assistant instance, where you can remove it:
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tjhorner&repository=home-assistant-weatherkit&category=integrations)
+
+Or you can follow these steps:
+
 1. Navigate to HACS in your sidebar.
 2. Go to "Integrations".
 3. Search for the WeatherKit integration in the list and click it.
