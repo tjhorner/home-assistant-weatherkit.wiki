@@ -24,3 +24,7 @@ If you manually installed, simply remove the `weatherkit` directory from your `c
 ## Verify Uninstallation
 
 If you don't see the notification or repair entity anymore, then you have successfully removed the custom component.
+
+## Troubleshooting
+
+If you are having issues with this process or are receiving other errors, join the [Home Assistant Discord](https://www.home-assistant.io/join-chat), and mention me (@tjhorner) in the #integrations channel. I can help you out there.
