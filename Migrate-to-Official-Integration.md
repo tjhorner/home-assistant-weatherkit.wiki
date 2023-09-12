@@ -14,7 +14,8 @@ Or you can follow these steps:
 2. Go to "Integrations".
 3. Search for the WeatherKit integration in the list and click it.
 4. Press the overflow menu (three vertical dots) and press "Remove".
-5. Restart Home Assistant.
+5. Ignore the warning about the integration being configured.
+6. Restart Home Assistant.
 
 ## Manual Removal
 
