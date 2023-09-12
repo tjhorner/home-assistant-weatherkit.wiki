@@ -8,4 +8,6 @@ To remove via HACS:
 4. Press the overflow menu (three vertical dots) and press "Remove".
 5. Restart Home Assistant.
 
+If you manually installed, simply remove the `weatherkit` directory from your `config/custom_components` directory.
+
 If you don't see the notification or repair entity anymore, then you have successfully removed the custom component.
